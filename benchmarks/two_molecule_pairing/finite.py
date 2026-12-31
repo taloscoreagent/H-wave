@@ -11,7 +11,7 @@ import tomli
 from hwave.sc import calc_eliashberg
 
 
-def run(sc, L, T, v0, nmat, name):
+def run(sc, L, T, v0, nmat, name, gaps=None):
     cfg = tomli.loads((sc / name).read_text())
     params = cfg["mode"]["param"]
     assert params["orbital_site"] == [0, 1] and params["filling"] == .75
@@ -37,6 +37,15 @@ def run(sc, L, T, v0, nmat, name):
         assert "# rpa_past_pole = true" not in lines
         row = next(s.split() for s in lines if s.startswith("# leading_eigenvalue = "))
         assert abs(float(row[3])-value) < 1e-7 and abs(float(row[4])) < 1e-8
+        if gaps is not None:
+            import numpy as np
+            rows = np.loadtxt(out / e["output_gap"])
+            assert rows.shape == (L*L, 11)
+            k = np.rint(rows[:, :2]*L/(2*np.pi)).astype(int) % L
+            assert len(np.unique(k, axis=0)) == L*L
+            dk = np.empty((L, L, 2, 2), complex)
+            dk[k[:, 0], k[:, 1]] = (rows[:, 3::2] + 1j*rows[:, 4::2]).reshape(-1, 2, 2)
+            gaps[e["pairing_type"]] = np.fft.fft2(dk, axes=(0, 1)) / (L*L)
         return value
 
 

@@ -24,12 +24,14 @@ def table(path):
     return rows[:, :2].astype(int), rows[:, 3:5].astype(int)-1, rows[:, 5]
 
 
-def calculate(sc, L, T, v0=.32, order=20, onsite=.4, filling=.75, details=None):
+def calculate(sc, L, T, v0=.32, order=20, onsite=.4, filling=.75, details=None, gaps=None):
     """Return mu, spin/charge indicators, S, T, T-S and eigenpair residuals.
 
     With either pole indicator >= 1 the last five entries are NaN.
     Only the supplied real hopping and distinct-site density model is supported.
     The optional details dict receives Rayleigh contributions for each mode.
+    A gaps dict receives the real-space, unweighted physical gap matrices
+    for both parity sectors, before any choice of sign or normalization.
     """
     if T <= 0 or onsite <= 0 or v0 < 0 or not 0 < filling < 1:
         raise ValueError("Invalid model parameters")
@@ -154,6 +156,13 @@ def calculate(sc, L, T, v0=.32, order=20, onsite=.4, filling=.75, details=None):
         # matrix. Check that we found a physical positive eigenvalue.
         assert residual < 1e-8 and vals[-1] > 0
         assert np.linalg.norm(project(z)-z) < 1e-9
+        if gaps is not None:
+            # z = sqrt(P) Delta. Recover Delta with the original equation
+            # to avoid taking the inverse square root of the pair metric.
+            y = root(z)
+            delta = -project(gam @ y + bare*y) / vals[-1]
+            assert np.linalg.norm(root(delta)-z) < 1e-8
+            gaps["singlet" if eta == 1 else "triplet"] = delta.reshape(*mesh, 2, 2)
         if details is not None:
             y = root(project(z))
 

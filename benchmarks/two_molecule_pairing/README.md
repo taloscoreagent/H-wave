@@ -4,6 +4,8 @@
 
 ![Thresholds and the difference between triplet and singlet temperatures](data/thresholds.png)
 
+[Gap patterns at the common threshold](structure/README.md) compare the projected sign changes of the two leading modes.
+
 ## Meaning and limitations
 
 Use the [tutorial inputs at cc11da7b](https://github.com/issp-center-dev/H-wave/tree/cc11da7b11d4a6aab5241a3453954ea9f10b5e57/docs/tutorial/Hubbard/SC). Keep the bare dispersion, U = 0.4, filling = 0.75 and the two distinct molecular sites. V₀ denotes **only** the two directed R = 0 entries in `coulombinter.dat`, both 0.32 in the sample. Other interactions stay fixed. The unit cell is the one supplied in the tutorial. All temperatures and couplings use the model's energy units.
