@@ -1,0 +1,10 @@
+L=12 Nmat=512 h=+0.8 max_long=0.73186709 max_trans=0.80577380 min_chi_c=-0.011250770 exact_min_chi_c=-0.011237492 min_chi_nn=+0.203843038 max_bubble_error=2.218e-05
+L=12 Nmat=512 h=-0.8 max_long=0.73186709 max_trans=0.80577380 min_chi_c=+0.180709843 exact_min_chi_c=+0.180699034 min_chi_nn=+0.203843038 max_bubble_error=2.218e-05
+L=24 Nmat=512 h=+0.8 max_long=0.72452155 max_trans=0.80952386 min_chi_c=-0.011076493 exact_min_chi_c=-0.011063400 min_chi_nn=+0.202120293 max_bubble_error=2.218e-05
+L=24 Nmat=512 h=-0.8 max_long=0.72452155 max_trans=0.80952386 min_chi_c=+0.180376560 exact_min_chi_c=+0.180365775 min_chi_nn=+0.202120293 max_bubble_error=2.218e-05
+L=24 Nmat=1024 h=+0.8 max_long=0.72452155 max_trans=0.80952386 min_chi_c=-0.011066677 exact_min_chi_c=-0.011063400 min_chi_nn=+0.202109977 max_bubble_error=5.55e-06
+L=24 Nmat=1024 h=-0.8 max_long=0.72452155 max_trans=0.80952386 min_chi_c=+0.180368475 exact_min_chi_c=+0.180365775 min_chi_nn=+0.202109977 max_bubble_error=5.55e-06
+L=36 Nmat=512 h=+0.8 max_long=0.72477119 max_trans=0.81019213 min_chi_c=-0.011079918 exact_min_chi_c=-0.011066822 min_chi_nn=+0.202186847 max_bubble_error=2.218e-05
+L=36 Nmat=512 h=-0.8 max_long=0.72477119 max_trans=0.81019213 min_chi_c=+0.180371435 exact_min_chi_c=+0.180360407 min_chi_nn=+0.202186847 max_bubble_error=2.218e-05
+L=48 Nmat=512 h=+0.8 max_long=0.72478369 max_trans=0.81036369 min_chi_c=-0.011149603 exact_min_chi_c=-0.011137187 min_chi_nn=+0.202126590 max_bubble_error=2.218e-05
+L=48 Nmat=512 h=-0.8 max_long=0.72478369 max_trans=0.81036369 min_chi_c=+0.180161731 exact_min_chi_c=+0.180150791 min_chi_nn=+0.202126590 max_bubble_error=2.218e-05
