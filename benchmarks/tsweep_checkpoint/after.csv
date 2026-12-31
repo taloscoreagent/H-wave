@@ -1,0 +1,8 @@
+case,rerun_temperatures,middle_reference,middle_returned,status
+pristine,,0.000834955638,0.000835,ok
+gap_from_T4,3.0 2.0,0.000834955638,0.000834955638,ok
+altered_summary,3.0 2.0,0.000834955638,0.000834955638,ok
+short_eigenvalue,3.0 2.0,0.000834955638,0.000834955638,ok
+short_sigma,3.0 2.0,0.000834955638,0.000834955638,ok
+nonfinite_sigma,3.0 2.0,0.000834955638,0.000834955638,ok
+unconverged_gap,3.0 2.0,0.000834955638,0.000834955638,ok
