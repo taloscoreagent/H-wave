@@ -4,7 +4,7 @@
 
 ![Thresholds and the difference between triplet and singlet temperatures](data/thresholds.png)
 
-[Gap patterns at the common threshold](structure/README.md) compare the projected sign changes of the two leading modes.
+[Gap patterns at the common threshold](structure/README.md) compare the projected sign changes of the two leading modes. [Self-consistent follow-up](../flex_pairing_feedback/README.md) tests whether the static crossing persists when the electronic propagator and pairing interaction depend on frequency.
 
 ## Meaning and limitations
 
