@@ -86,7 +86,7 @@ def compute(path, corrected=False):
     with np.load(path, allow_pickle=False) as z:
         L, M = int(z["L"]), int(z["nmat"])
         T, U, V = float(z["T"]), float(z["U"]), float(z["V"])
-        assert z["scf_converged"] and L in (16, 24, 32, 48) and M > 0 and M % 2 == 0
+        assert z["scf_converged"] and L in (16, 20, 22, 24, 32, 48) and M > 0 and M % 2 == 0
         assert T == .02 and U == 4 and z["filling"] == .7 and 0 <= V <= 1.2
         n = L*L
         g = z["green"]

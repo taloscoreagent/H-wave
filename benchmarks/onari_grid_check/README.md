@@ -2,6 +2,8 @@
 
 The optional 32 × 32 H-wave check gave a different triplet eigenvalue when regenerated on macOS. **With the original zero-tail setting at 256 frequencies, the regenerated V = 1.2 solution is noncausal.** All reported static pole indicators are below one, yet the sampled charge denominator changes sign at nonzero Matsubara transfer. The same defect appears in two historical 16 × 16 inputs. The triplet enhancement survives on sign-checked grids, with a different size.
 
+**Follow-up on 33 momentum grids.** A [larger study up to 192 × 192](README_refine.md) found that only one coarse grid crosses λ = 1 under one of three treatments of the high frequencies. The [spin and charge controls](README_split.md) isolate the sensitive part of the calculation. A [free-band reference](README_reference.md) supplies a third treatment of the omitted frequencies and checks the density of 1.4 electrons per site.
+
 ![Charge denominator and self-energy in three converged FLEX runs](response.png)
 
 We use the original single-band square lattice in reduced FLEX with nearest-neighbour t = 1, on-site U = 4, temperature T = 0.02, filling parameter 0.7 and nearest-neighbour repulsion V. All energy scales are model units. The reduced FLEX treatment of the off-site interaction is approximate. These calculations diagnose a numerical benchmark. They do not establish a phase boundary or a transition temperature.
