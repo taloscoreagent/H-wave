@@ -2,6 +2,8 @@
 
 The optional 32 × 32 H-wave check gave a different triplet eigenvalue when regenerated on macOS. **With the original zero-tail setting at 256 frequencies, the regenerated V = 1.2 solution is noncausal.** All reported static pole indicators are below one, yet the sampled charge denominator changes sign at nonzero Matsubara transfer. The same defect appears in two historical 16 × 16 inputs. The triplet enhancement survives on sign-checked grids, with a different size.
 
+**Frequency-cutoff follow-up.** [Recomputing the normal state](README_cutoff.md) takes the 20 × 20 unit-tail estimate from 1.513 at 512 frequencies to 0.408 at 32,768. The increase with V survives on six grids at 4,096 frequencies. See the [dynamic denominator checks](README_nyquist.md) for an independent test of the normal states.
+
 **Follow-up on 33 momentum grids.** A [larger study up to 192 × 192](README_refine.md) found that only one coarse grid crosses λ = 1 under one of three treatments of the high frequencies. The [spin and charge controls](README_split.md) isolate the sensitive part of the calculation. A [free-band reference](README_reference.md) supplies a third treatment of the omitted frequencies and checks the density of 1.4 electrons per site.
 
 ![Charge denominator and self-energy in three converged FLEX runs](response.png)

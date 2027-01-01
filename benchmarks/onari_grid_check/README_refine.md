@@ -2,6 +2,8 @@
 
 At V = 1.2 and T = 0.02, the unit-tail estimate of the leading odd-parity triplet eigenvalue is **1.513 on a 20 × 20 momentum grid**. That is the only value above one across 33 grids and three frequency prescriptions. The same input gives **0.963** with a free-band continuation and **0.340** with finite sums. On the finest meshes all three estimates are below 0.45.
 
+**Frequency-cutoff follow-up.** [Recomputing the normal state](README_cutoff.md) takes the 20 × 20 unit-tail estimate from 1.513 at 512 frequencies to 0.408 at 32,768. The increase with V survives on six grids at 4,096 frequencies. See the [dynamic denominator checks](README_nyquist.md) for an independent test of the normal states.
+
 ![Eigenvalues and spin-correction sensitivity across grid widths](refinement.png)
 
 The [data](refinement.csv) cover all even widths from 16 to 64, then 72, 80, 96, 100, 112, 120, 144 and 192. At eight widths we also repeated V = 0 and 0.8. The eigenvalue increases with V at all eight widths under each prescription. The threshold crossing on the coarse mesh is not stable under momentum refinement or a change in the treatment of the frequency tail. This model calculation cannot establish a transition temperature.
